@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "license": "MIT",
-  "description": "Production AI coding agent skills and workspace verification rules (cursor-rules-hub, cursor, cursor-rules).",
+  "description": "Production AI coding agent skills and workspace verification rules (cursor-rules-hub, cursor, cursor-rules, claude, mcp).",
   "scripts": {
     "check": "node skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs --json",
     "check:strict": "node skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs --strict",

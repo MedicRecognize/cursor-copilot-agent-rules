@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository provides 3 domain-specific Agent Skills (`cursor-rules-hub`, `cursor`, `cursor-rules`) compatible with Claude Code, Cursor, OpenAI Codex, Windsurf, Cline, and Roo Code.
+This repository provides 7 domain-specific Agent Skills (`cursor-rules-hub`, `cursor`, `cursor-rules`, `claude`, `mcp`, `nextjs`, `typescript`) compatible with Claude Code, Cursor, OpenAI Codex, Windsurf, Cline, and Roo Code.
 
 ## Repository Structure
 
