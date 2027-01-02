@@ -7,28 +7,28 @@
 
 Production-ready AI coding agent skills for **Cursor Copilot Agent Rules** (`cursor-rules-hub`, `cursor`, `cursor-rules`), featuring deterministic workspace baseline diagnostics, architecture boundary rules, and pre-release verification checklists.
 
-## Quick Install
+## Quick Install & Baseline Verification
 
-Install any individual skill with the [`skills`](https://www.npmjs.com/package/skills) CLI:
+Install and verify workspace baseline in one command with the [`skills`](https://www.npmjs.com/package/skills) CLI:
 
 ```bash
-npx skills add MedicRecognize/cursor-copilot-agent-rules@cursor-rules-hub
+npx -y skills add MedicRecognize/cursor-copilot-agent-rules@cursor-rules-hub -y && node .agents/skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs --json
 ```
 
-Or install the complete repository pack:
+Or install the complete repository pack and run diagnostics:
 
 ```bash
-npx skills add MedicRecognize/cursor-copilot-agent-rules
-npx skills add MedicRecognize/cursor-copilot-agent-rules --skill cursor-rules-hub --skill cursor
+npx -y skills add MedicRecognize/cursor-copilot-agent-rules -y && node .agents/skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs --json
+npx -y skills add MedicRecognize/cursor-copilot-agent-rules --skill cursor-rules-hub --skill cursor -y && node .agents/skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs --json
 ```
 
 ## Included Skills (3)
 
 | # | Skill | Domain | Diagnostic Script | Install Command | Summary |
 | ---: | :--- | :--- | :--- | :--- | :--- |
-| 1 | **[`cursor-rules-hub`](./skills/cursor-rules-hub/SKILL.md)** | AI Coding Workflows & Rules | [`check-cursor-rules-hub.mjs`](./skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs) | `npx skills add MedicRecognize/cursor-copilot-agent-rules@cursor-rules-hub` | Production Cursor `.cursor/rules/*.mdc` authoring hub covering tight glob scoping, zero-bloat context budgets, enfo... |
-| 2 | **[`cursor`](./skills/cursor/SKILL.md)** | AI Coding IDEs | [`check-cursor.mjs`](./skills/cursor/scripts/check-cursor.mjs) | `npx skills add MedicRecognize/cursor-copilot-agent-rules@cursor` | Production Cursor IDE agent architecture covering glob-scoped .cursor/rules/*.mdc files, .cursorignore context budg... |
-| 3 | **[`cursor-rules`](./skills/cursor-rules/SKILL.md)** | AI Coding IDEs | [`check-cursor-rules.mjs`](./skills/cursor-rules/scripts/check-cursor-rules.mjs) | `npx skills add MedicRecognize/cursor-copilot-agent-rules@cursor-rules` | Production Cursor Rules engineering covering `.cursor/rules/*.mdc` frontmatter schemas, glob specificity, global ru... |
+| 1 | **[`cursor-rules-hub`](./skills/cursor-rules-hub/SKILL.md)** | AI Coding Workflows & Rules | [`check-cursor-rules-hub.mjs`](./skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs) | `npx -y skills add MedicRecognize/cursor-copilot-agent-rules@cursor-rules-hub -y && node .agents/skills/cursor-rules-hub/scripts/check-cursor-rules-hub.mjs --json` | Production Cursor `.cursor/rules/*.mdc` authoring hub covering tight glob scoping, zero-bloat context budgets, enfo... |
+| 2 | **[`cursor`](./skills/cursor/SKILL.md)** | AI Coding IDEs | [`check-cursor.mjs`](./skills/cursor/scripts/check-cursor.mjs) | `npx -y skills add MedicRecognize/cursor-copilot-agent-rules@cursor -y && node .agents/skills/cursor/scripts/check-cursor.mjs --json` | Production Cursor IDE agent architecture covering glob-scoped .cursor/rules/*.mdc files, .cursorignore context budg... |
+| 3 | **[`cursor-rules`](./skills/cursor-rules/SKILL.md)** | AI Coding IDEs | [`check-cursor-rules.mjs`](./skills/cursor-rules/scripts/check-cursor-rules.mjs) | `npx -y skills add MedicRecognize/cursor-copilot-agent-rules@cursor-rules -y && node .agents/skills/cursor-rules/scripts/check-cursor-rules.mjs --json` | Production Cursor Rules engineering covering `.cursor/rules/*.mdc` frontmatter schemas, glob specificity, global ru... |
 
 ## Workspace Diagnostics
 
