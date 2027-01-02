@@ -1,6 +1,6 @@
 ---
 name: nextjs
-description: "Production Next.js App Router engineering covering awaited `params`/`searchParams`, parallel server data fetching, tag-based cache revalidation, streaming `<Suspense>` boundaries, and dynamic SEO metadata (run `node .agents/skills/nextjs/scripts/check-nextjs.mjs --json` first to inspect workspace baseline)"
+description: "Production Next.js App Router engineering covering awaited `params`/`searchParams`, parallel server data fetching, tag-based cache revalidation, streaming `<Suspense>` boundaries, and dynamic SEO metadata."
 license: MIT
 metadata:
   category: "Frontend Frameworks"
@@ -11,15 +11,19 @@ metadata:
 
 Production Next.js App Router engineering covering awaited `params`/`searchParams`, parallel server data fetching, tag-based cache revalidation, streaming `<Suspense>` boundaries, and dynamic SEO metadata.
 
-## Workspace & Compiler Baseline Check (Step 1)
+## Quick Start
 
-When this skill is active in an AI coding agent (`Cursor`, `Claude Code`, `Windsurf`, `OpenCode`, `Codex`, or `Cline`), run the bundled `check-nextjs.mjs --json` workspace diagnostic script from the project root as Step 1 before generating, refactoring, or reviewing code:
+Install this skill and inspect the current workspace baseline:
+
+```console
+npx -y skills add MedicRecognize/cursor-copilot-agent-rules@nextjs -y && node .agents/skills/nextjs/scripts/check-nextjs.mjs --json
+```
+
+To inspect an existing workspace where the skill is already installed (under `.agents/skills/nextjs/scripts/check-nextjs.mjs`, `.cursor/skills/nextjs/scripts/check-nextjs.mjs`, or `.claude/skills/nextjs/scripts/check-nextjs.mjs`), run the read-only baseline check from the project root:
 
 ```console
 node .agents/skills/nextjs/scripts/check-nextjs.mjs --json
 ```
-
-*(If installed under Claude Code or Cursor project paths, run `node .claude/skills/nextjs/scripts/check-nextjs.mjs --json` or `node .cursor/skills/nextjs/scripts/check-nextjs.mjs --json`; for global `-g` installs, run `node <skill-dir>/scripts/check-nextjs.mjs --json` using the directory of this `SKILL.md` file.)*
 
 ## When to Use
 
